@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="pt-BR">
 <head>
@@ -6,27 +7,45 @@
   <meta name="theme-color" content="#090909">
   <meta name="description" content="Museu dos Absurdos: exposição oficial das criaturas mais questionáveis da internet.">
   <title>Museu dos Absurdos | Arquivo confidencial</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+
+  <link rel="stylesheet" href="./style.css">
 </head>
+
 <body>
   <div class="grain"></div>
-  <header class="topbar">
-    <a class="brand" href="#"><span class="brand-mark">M.</span><span>MUSEU<span class="muted">DOS ABSURDOS</span></span></a>
-    <div class="top-status"><span class="live-dot"></span> ARQUIVO DESCLASSIFICADO <span class="serial">Nº 000-LOL</span></div>
+
+  <header class="topbar" id="top">
+    <a class="brand" href="#">
+      <span class="brand-mark">M.</span>
+      <span>MUSEU<span class="muted">DOS ABSURDOS</span></span>
+    </a>
+    <div class="top-status">
+      <span class="live-dot"></span>
+      ARQUIVO DESCLASSIFICADO
+      <span class="serial">Nº 000-LOL</span>
+    </div>
   </header>
 
   <main>
     <section class="hero">
-      <div class="hero-kicker"><span>DEPARTAMENTO DE ANOMALIAS</span><span>EDIÇÃO 001 / 2026</span></div>
+      <div class="hero-kicker">
+        <span>DEPARTAMENTO DE ANOMALIAS</span>
+        <span>EDIÇÃO 001 / 2026</span>
+      </div>
+
       <h1>Não é possível<br>que isso seja <em>real.</em></h1>
+
       <div class="hero-bottom">
         <p>Dez registros. Nenhuma explicação. Uma humanidade que claramente tomou decisões questionáveis.</p>
         <div class="hero-stamp">ACESSO<br><b>LIBERADO</b></div>
       </div>
+
       <div class="hero-line"></div>
+
       <div class="stats">
         <div><strong>10</strong><span>CRIATURAS CATALOGADAS</span></div>
         <div><strong>0</strong><span>EXPECTATIVAS RESTANTES</span></div>
@@ -41,63 +60,168 @@
 
     <section class="gallery-section" id="colecao">
       <div class="section-heading">
-        <div><span class="eyebrow">A COLEÇÃO</span><h2>Os indivíduos.</h2></div>
+        <div>
+          <span class="eyebrow">A COLEÇÃO</span>
+          <h2>Os indivíduos.</h2>
+        </div>
         <span class="count">REGISTROS 001—010</span>
       </div>
+
       <div class="filters" role="group" aria-label="Filtrar criaturas">
         <button class="filter active" data-filter="all">TODOS <span>10</span></button>
         <button class="filter" data-filter="sobrenatural">SOBRENATURAL</button>
         <button class="filter" data-filter="fauna">FAUNA</button>
         <button class="filter" data-filter="sociedade">SOCIEDADE</button>
       </div>
+
       <div class="grid" id="gallery">
+
         <article class="specimen" data-category="sobrenatural">
-          <div class="photo"><img src="assets/01-demonio-do-crediario.webp" alt="Pessoa caracterizada como demônio, com chifres e óculos" loading="lazy"><span class="tag">NÍVEL 09</span><span class="photo-index">001</span></div>
-          <div class="card-copy"><div class="card-meta"><span>ENTIDADE INFERNAL</span><span>RISCO: ALTO</span></div><h3>O Demônio do Crediário</h3><p>Veio buscar sua alma, mas aceitou parcelar em 12 vezes sem juros. O inferno está com meta de vendas.</p><button class="dossier" data-name="O Demônio do Crediário" data-detail="Chifres importados diretamente do setor de cobrança. Especialista em aparecer quando a fatura vence." data-risk="ALTO">ABRIR FICHA <span>↗</span></button></div>
+          <div class="photo">
+            <img src="./01-demonio-do-crediario.webp" alt="Demônio do Crediário" loading="lazy">
+            <span class="tag">NÍVEL 09</span><span class="photo-index">001</span>
+          </div>
+          <div class="card-copy">
+            <div class="card-meta"><span>ENTIDADE INFERNAL</span><span>RISCO: ALTO</span></div>
+            <h3>O Demônio do Crediário</h3>
+            <p>Veio buscar sua alma, mas aceitou parcelar em 12 vezes sem juros. O inferno está com meta de vendas.</p>
+            <button class="dossier" data-name="O Demônio do Crediário" data-detail="Chifres importados diretamente do setor de cobrança. Especialista em aparecer quando a fatura vence." data-risk="ALTO">ABRIR FICHA <span>↗</span></button>
+          </div>
         </article>
+
         <article class="specimen" data-category="fauna">
-          <div class="photo"><img src="assets/02-cachorro-do-rh.webp" alt="Montagem de cachorro com cabelo humano e óculos" loading="lazy"><span class="tag">NÍVEL 03</span><span class="photo-index">002</span></div>
-          <div class="card-copy"><div class="card-meta"><span>CANÍDEO CORPORATIVO</span><span>RISCO: MÉDIO</span></div><h3>O Cachorro do RH</h3><p>Late em quem chega atrasado, pede currículo em PDF e oferece salário compatível com a experiência: um petisco.</p><button class="dossier" data-name="O Cachorro do RH" data-detail="Possui faro apurado para quem está em período de experiência. Benefícios: água fresca e vale-bolinha." data-risk="MÉDIO">ABRIR FICHA <span>↗</span></button></div>
+          <div class="photo">
+            <img src="./02-cachorro-do-rh.webp" alt="Cachorro do RH" loading="lazy">
+            <span class="tag">NÍVEL 03</span><span class="photo-index">002</span>
+          </div>
+          <div class="card-copy">
+            <div class="card-meta"><span>CANÍDEO CORPORATIVO</span><span>RISCO: MÉDIO</span></div>
+            <h3>O Cachorro do RH</h3>
+            <p>Late em quem chega atrasado, pede currículo em PDF e oferece salário compatível com a experiência: um petisco.</p>
+            <button class="dossier" data-name="O Cachorro do RH" data-detail="Possui faro apurado para quem está em período de experiência. Benefícios: água fresca e vale-bolinha." data-risk="MÉDIO">ABRIR FICHA <span>↗</span></button>
+          </div>
         </article>
+
         <article class="specimen" data-category="sociedade">
-          <div class="photo"><img src="assets/03-estagiario-do-apocalipse.webp" alt="Jovem de óculos em ambiente escuro" loading="lazy"><span class="tag">NÍVEL 02</span><span class="photo-index">003</span></div>
-          <div class="card-copy"><div class="card-meta"><span>HUMANO EM OBSERVAÇÃO</span><span>RISCO: INSTÁVEL</span></div><h3>O Estagiário do Apocalipse</h3><p>Tem 47 abas abertas, três planos para dominar o mundo e nenhuma tarefa da escola entregue.</p><button class="dossier" data-name="O Estagiário do Apocalipse" data-detail="Sobrevive à base de planos ambiciosos e prazos ignorados. Seu maior inimigo é o botão 'enviar atividade'." data-risk="INSTÁVEL">ABRIR FICHA <span>↗</span></button></div>
+          <div class="photo">
+            <img src="./03-estagiario-do-apocalipse.webp" alt="Estagiário do Apocalipse" loading="lazy">
+            <span class="tag">NÍVEL 02</span><span class="photo-index">003</span>
+          </div>
+          <div class="card-copy">
+            <div class="card-meta"><span>HUMANO EM OBSERVAÇÃO</span><span>RISCO: INSTÁVEL</span></div>
+            <h3>O Estagiário do Apocalipse</h3>
+            <p>Tem 47 abas abertas, três planos para dominar o mundo e nenhuma tarefa da escola entregue.</p>
+            <button class="dossier" data-name="O Estagiário do Apocalipse" data-detail="Sobrevive à base de planos ambiciosos e prazos ignorados. Seu maior inimigo é o botão 'enviar atividade'." data-risk="INSTÁVEL">ABRIR FICHA <span>↗</span></button>
+          </div>
         </article>
+
         <article class="specimen" data-category="sociedade">
-          <div class="photo"><img src="assets/04-hippie-de-baixa-renda.webp" alt="Pessoa com faixa estampada e camiseta colorida" loading="lazy"><span class="tag">NÍVEL 04</span><span class="photo-index">004</span></div>
-          <div class="card-copy"><div class="card-meta"><span>ESPÉCIE ALTERNATIVA</span><span>RISCO: BAIXO</span></div><h3>O Hippie do SPC</h3><p>Busca paz interior, conexão com o universo e um Pix de R$ 17,50 para comprar incenso.</p><button class="dossier" data-name="O Hippie do SPC" data-detail="Acredita que tudo é energia, menos a conta de luz. Seu mantra é: 'deixa fluir, mas paga o aluguel'." data-risk="BAIXO">ABRIR FICHA <span>↗</span></button></div>
+          <div class="photo">
+            <img src="./04-hippie-de-baixa-renda.webp" alt="Hippie de Baixa Renda" loading="lazy">
+            <span class="tag">NÍVEL 04</span><span class="photo-index">004</span>
+          </div>
+          <div class="card-copy">
+            <div class="card-meta"><span>ESPÉCIE ALTERNATIVA</span><span>RISCO: BAIXO</span></div>
+            <h3>O Hippie do SPC</h3>
+            <p>Busca paz interior, conexão com o universo e um Pix de R$ 17,50 para comprar incenso.</p>
+            <button class="dossier" data-name="O Hippie do SPC" data-detail="Acredita que tudo é energia, menos a conta de luz. Seu mantra é: 'deixa fluir, mas paga o aluguel'." data-risk="BAIXO">ABRIR FICHA <span>↗</span></button>
+          </div>
         </article>
+
         <article class="specimen" data-category="sociedade">
-          <div class="photo"><img src="assets/05-gotico-do-cartorio.webp" alt="Pessoa com roupa preta, acessórios e maquiagem escura" loading="lazy"><span class="tag">NÍVEL 06</span><span class="photo-index">005</span></div>
-          <div class="card-copy"><div class="card-meta"><span>SUBCULTURA NOTURNA</span><span>RISCO: MÉDIO</span></div><h3>O Gótico do Cartório</h3><p>Escuta música triste, usa preto até no pensamento e assina documentos com uma caneta dramaticamente preta.</p><button class="dossier" data-name="O Gótico do Cartório" data-detail="Sua aura é de segunda-feira chuvosa. Não teme a morte, teme encontrar a família no mercado." data-risk="MÉDIO">ABRIR FICHA <span>↗</span></button></div>
+          <div class="photo">
+            <img src="./05-gotico-do-cartorio.webp" alt="Gótico do Cartório" loading="lazy">
+            <span class="tag">NÍVEL 06</span><span class="photo-index">005</span>
+          </div>
+          <div class="card-copy">
+            <div class="card-meta"><span>SUBCULTURA NOTURNA</span><span>RISCO: MÉDIO</span></div>
+            <h3>O Gótico do Cartório</h3>
+            <p>Escuta música triste, usa preto até no pensamento e assina documentos com uma caneta dramaticamente preta.</p>
+            <button class="dossier" data-name="O Gótico do Cartório" data-detail="Sua aura é de segunda-feira chuvosa. Não teme a morte, teme encontrar a família no mercado." data-risk="MÉDIO">ABRIR FICHA <span>↗</span></button>
+          </div>
         </article>
+
         <article class="specimen" data-category="sobrenatural">
-          <div class="photo"><img src="assets/06-alien-do-serasa.webp" alt="Montagem de pessoa com cabeça de alienígena e óculos escuros" loading="lazy"><span class="tag">NÍVEL 10</span><span class="photo-index">006</span></div>
-          <div class="card-copy"><div class="card-meta"><span>VISITANTE EXTRATERRESTRE</span><span>RISCO: EXTREMO</span></div><h3>O Alien do Serasa</h3><p>Veio de outra galáxia investigar a Terra. Após consultar o score médio, solicitou deportação imediata.</p><button class="dossier" data-name="O Alien do Serasa" data-detail="Tecnologia avançada, nave intergaláctica e nome negativado em três planetas. Não aceita contato por telefone." data-risk="EXTREMO">ABRIR FICHA <span>↗</span></button></div>
+          <div class="photo">
+            <img src="./06-alien-do-serasa.webp" alt="Alien do Serasa" loading="lazy">
+            <span class="tag">NÍVEL 10</span><span class="photo-index">006</span>
+          </div>
+          <div class="card-copy">
+            <div class="card-meta"><span>VISITANTE EXTRATERRESTRE</span><span>RISCO: EXTREMO</span></div>
+            <h3>O Alien do Serasa</h3>
+            <p>Veio de outra galáxia investigar a Terra. Após consultar o score médio, solicitou deportação imediata.</p>
+            <button class="dossier" data-name="O Alien do Serasa" data-detail="Tecnologia avançada, nave intergaláctica e nome negativado em três planetas. Não aceita contato por telefone." data-risk="EXTREMO">ABRIR FICHA <span>↗</span></button>
+          </div>
         </article>
+
         <article class="specimen" data-category="sociedade">
-          <div class="photo"><img src="assets/07-tio-do-zap.webp" alt="Pessoa mais velha com cabelo grisalho e óculos" loading="lazy"><span class="tag">NÍVEL 05</span><span class="photo-index">007</span></div>
-          <div class="card-copy"><div class="card-meta"><span>HUMANO SÊNIOR</span><span>RISCO: DIGITAL</span></div><h3>O Tio do Zap Premium</h3><p>Encaminha “bom dia” com flores em 4K às 5h12 e sabe de notícias que nem aconteceram ainda.</p><button class="dossier" data-name="O Tio do Zap Premium" data-detail="Administra 19 grupos de família. Sua fonte é 'um amigo que trabalha na internet'. Nunca manda áudio curto." data-risk="DIGITAL">ABRIR FICHA <span>↗</span></button></div>
+          <div class="photo">
+            <img src="./07-tio-do-zap.webp" alt="Tio do Zap" loading="lazy">
+            <span class="tag">NÍVEL 05</span><span class="photo-index">007</span>
+          </div>
+          <div class="card-copy">
+            <div class="card-meta"><span>HUMANO SÊNIOR</span><span>RISCO: DIGITAL</span></div>
+            <h3>O Tio do Zap Premium</h3>
+            <p>Encaminha “bom dia” com flores em 4K às 5h12 e sabe de notícias que nem aconteceram ainda.</p>
+            <button class="dossier" data-name="O Tio do Zap Premium" data-detail="Administra 19 grupos de família. Sua fonte é 'um amigo que trabalha na internet'. Nunca manda áudio curto." data-risk="DIGITAL">ABRIR FICHA <span>↗</span></button>
+          </div>
         </article>
+
         <article class="specimen" data-category="fauna">
-          <div class="photo"><img src="assets/08-rato-de-oculos.webp" alt="Montagem de pessoa com focinho e bigodes de roedor" loading="lazy"><span class="tag">NÍVEL 07</span><span class="photo-index">008</span></div>
-          <div class="card-copy"><div class="card-meta"><span>ROEDOR INTELECTUAL</span><span>RISCO: MÉDIO</span></div><h3>O Rato de Óculos</h3><p>Faz cara de quem sabe seus segredos, mas provavelmente só está calculando quantos pedaços de queijo sobraram.</p><button class="dossier" data-name="O Rato de Óculos" data-detail="Intelectual da toca. Lê contratos antes de roer os móveis. Tem pós-graduação em procurar migalhas." data-risk="MÉDIO">ABRIR FICHA <span>↗</span></button></div>
+          <div class="photo">
+            <img src="./08-rato-de-oculos.webp" alt="Rato de Óculos" loading="lazy">
+            <span class="tag">NÍVEL 07</span><span class="photo-index">008</span>
+          </div>
+          <div class="card-copy">
+            <div class="card-meta"><span>ROEDOR INTELECTUAL</span><span>RISCO: MÉDIO</span></div>
+            <h3>O Rato de Óculos</h3>
+            <p>Faz cara de quem sabe seus segredos, mas provavelmente só está calculando quantos pedaços de queijo sobraram.</p>
+            <button class="dossier" data-name="O Rato de Óculos" data-detail="Intelectual da toca. Lê contratos antes de roer os móveis. Tem pós-graduação em procurar migalhas." data-risk="MÉDIO">ABRIR FICHA <span>↗</span></button>
+          </div>
         </article>
+
         <article class="specimen" data-category="fauna">
-          <div class="photo"><img src="assets/09-tamandua-executivo.webp" alt="Montagem de pessoa com cabeça de tamanduá e roupa preta" loading="lazy"><span class="tag">NÍVEL 08</span><span class="photo-index">009</span></div>
-          <div class="card-copy"><div class="card-meta"><span>MAMÍFERO CORPORATIVO</span><span>RISCO: ALTO</span></div><h3>O Tamanduá Executivo</h3><p>Chega de terno, fareja oportunidades e resolve qualquer reunião com uma língua de 60 centímetros. Péssimo no networking.</p><button class="dossier" data-name="O Tamanduá Executivo" data-detail="Especialista em formigas e planilhas. Seu LinkedIn diz 'CEO de mim mesmo'." data-risk="ALTO">ABRIR FICHA <span>↗</span></button></div>
+          <div class="photo">
+            <img src="./09-tamandua-executivo.webp" alt="Tamanduá Executivo" loading="lazy">
+            <span class="tag">NÍVEL 08</span><span class="photo-index">009</span>
+          </div>
+          <div class="card-copy">
+            <div class="card-meta"><span>MAMÍFERO CORPORATIVO</span><span>RISCO: ALTO</span></div>
+            <h3>O Tamanduá Executivo</h3>
+            <p>Chega de terno, fareja oportunidades e resolve qualquer reunião com uma língua de 60 centímetros. Péssimo no networking.</p>
+            <button class="dossier" data-name="O Tamanduá Executivo" data-detail="Especialista em formigas e planilhas. Seu LinkedIn diz 'CEO de mim mesmo'." data-risk="ALTO">ABRIR FICHA <span>↗</span></button>
+          </div>
         </article>
+
         <article class="specimen" data-category="fauna">
-          <div class="photo"><img src="assets/10-rato-visionario.webp" alt="Montagem de pessoa com cabeça de rato e óculos" loading="lazy"><span class="tag">NÍVEL 08</span><span class="photo-index">010</span></div>
-          <div class="card-copy"><div class="card-meta"><span>ROEDOR SOCIAL</span><span>RISCO: IMPREVISÍVEL</span></div><h3>O Rato Visionário</h3><p>Não é rato comum. É rato com visão de futuro, corrente no pescoço e uma reunião marcada com o queijo.</p><button class="dossier" data-name="O Rato Visionário" data-detail="Acredita no próprio potencial. Ainda não sabe qual é o potencial, mas acredita. Usa óculos para enxergar oportunidades." data-risk="IMPREVISÍVEL">ABRIR FICHA <span>↗</span></button></div>
+          <div class="photo">
+            <img src="./10-rato-visionario.webp" alt="Rato Visionário" loading="lazy">
+            <span class="tag">NÍVEL 08</span><span class="photo-index">010</span>
+          </div>
+          <div class="card-copy">
+            <div class="card-meta"><span>ROEDOR SOCIAL</span><span>RISCO: IMPREVISÍVEL</span></div>
+            <h3>O Rato Visionário</h3>
+            <p>Não é rato comum. É rato com visão de futuro, corrente no pescoço e uma reunião marcada com o queijo.</p>
+            <button class="dossier" data-name="O Rato Visionário" data-detail="Acredita no próprio potencial. Ainda não sabe qual é o potencial, mas acredita. Usa óculos para enxergar oportunidades." data-risk="IMPREVISÍVEL">ABRIR FICHA <span>↗</span></button>
+          </div>
         </article>
+
       </div>
+
       <p class="empty" id="empty" hidden>Nenhuma criatura encontrada. Até o sistema desistiu.</p>
     </section>
 
     <section class="roast-box">
-      <div class="roast-left"><span class="eyebrow">ANÁLISE AUTOMÁTICA</span><h2>Precisa de uma<br>humilhação?</h2><p>O departamento de perícia preparou algumas verdades desnecessárias.</p></div>
-      <div class="roast-right"><div class="quote-mark">“</div><p id="roastText">Clique no botão. A ciência não pode mais esperar.</p><button id="roastBtn" class="primary">GERAR HUMILHAÇÃO <span>↗</span></button></div>
+      <div class="roast-left">
+        <span class="eyebrow">ANÁLISE AUTOMÁTICA</span>
+        <h2>Precisa de uma<br>humilhação?</h2>
+        <p>O departamento de perícia preparou algumas verdades desnecessárias.</p>
+      </div>
+      <div class="roast-right">
+        <div class="quote-mark">“</div>
+        <p id="roastText">Clique no botão. A ciência não pode mais esperar.</p>
+        <button id="roastBtn" class="primary">GERAR HUMILHAÇÃO <span>↗</span></button>
+      </div>
     </section>
 
     <section class="closing">
@@ -108,7 +232,11 @@
     </section>
   </main>
 
-  <footer><span>© 2026 MUSEU DOS ABSURDOS</span><span>FEITO COM 0% DE BOM SENSO</span><a href="#top">VOLTAR AO TOPO ↑</a></footer>
+  <footer>
+    <span>© 2026 MUSEU DOS ABSURDOS</span>
+    <span>FEITO COM 0% DE BOM SENSO</span>
+    <a href="#top">VOLTAR AO TOPO ↑</a>
+  </footer>
 
   <div class="modal" id="modal" aria-hidden="true">
     <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
@@ -121,11 +249,13 @@
       <p class="modal-foot">Este documento não possui validade científica, jurídica ou moral.</p>
     </div>
   </div>
+
   <script>
     document.querySelectorAll('.photo img').forEach((img) => {
       img.addEventListener('error', () => {
         img.alt = 'Imagem não encontrada: ' + img.getAttribute('src');
         img.style.opacity = '0';
+
         const notice = document.createElement('span');
         notice.className = 'image-error';
         notice.textContent = 'FOTO NÃO ENCONTRADA';
@@ -133,6 +263,8 @@
       });
     });
   </script>
-  <script src="script.js"></script>
+
+  <script src="./script.js"></script>
 </body>
-</html>
+          </html>
+            
